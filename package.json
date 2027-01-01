@@ -18,9 +18,9 @@
     "verify": "npm run build && npm run test && npm run lint:md && npm run check:links && npm run check:og && npm run check:readme"
   },
   "dependencies": {
-    "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.3",
-    "astro": "7.2.2"
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.8",
+    "astro": "7.5.4"
   },
   "devDependencies": {
     "cheerio": "1.2.0",
